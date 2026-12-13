@@ -1,8 +1,5 @@
 - 👋 Hi, I’m @changez
-- 👀 I’m interested in Coding
-- 🌱 I’m currently learning CSS
-- Living in Delhi
-- Pursuing B.SC
+
   
 
 
